@@ -8,7 +8,7 @@
 
 [Project Plan](https://github.com/tanasatit/ku-polls/wiki/Project-Plan)
 
-## Iteration
+## Iteration Plan
 
 [Iteration1](https://github.com/tanasatit/ku-polls/wiki/Iteration1)
 
