@@ -1,4 +1,4 @@
-# KU-Polls requirement
+# KU Polls requirement
 1.
 2.
 3.
