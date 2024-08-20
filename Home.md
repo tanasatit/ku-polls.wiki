@@ -2,7 +2,7 @@
 
 ## Project Documentation
 
-- [Vision](https://github.com/tanasatit/ku-polls/wiki/Vision)
+- [Vision and Scope](https://github.com/tanasatit/ku-polls/wiki/Vision and Scope)
 
 - [Requirements](https://github.com/tanasatit/ku-polls/wiki/Requirements)
 
