@@ -18,9 +18,9 @@ The development will use an iterative process with 4 iterations. Each iteration 
 Project documents and technical documents are stored in the project wiki on GitHub.
 
 Project documents include:
-- [[Project Plan]]
-- [[Requirements]]
-- [[Vision and Scope]] statement
+- Project Plan
+- Requirements
+- Vision and Scope statement
 - Iteration Plan for each iteration
 - Summary of Retrospectives
 - Software design documents
