@@ -4,4 +4,4 @@
 
 [Requirements](https://github.com/tanasatit/ku-polls/wiki/Requirements)
 
-[Project Plan](https://github.com/tanasatit/Year1-Project-tanasatit/wiki/How-to-Install)
+[Project Plan](https://github.com/tanasatit/ku-polls/wiki/Project-Plan)
