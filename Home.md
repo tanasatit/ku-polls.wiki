@@ -10,9 +10,9 @@
 
 ## Iteration Plan
 
-- [Iteration1](https://github.com/tanasatit/ku-polls/wiki/Iteration1)
+- [Iteration 1 Plan](https://github.com/tanasatit/ku-polls/wiki/Iteration1)
 
-- [Iteration2](https://github.com/tanasatit/ku-polls/wiki/Iteration2)
+- [Iteration 2 Plan](https://github.com/tanasatit/ku-polls/wiki/Iteration2)
 
-- [Iteration3](https://github.com/tanasatit/ku-polls/wiki/Iteration3)
+- [Iteration 3 Plan](https://github.com/tanasatit/ku-polls/wiki/Iteration3)
 
