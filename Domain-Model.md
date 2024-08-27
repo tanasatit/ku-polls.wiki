@@ -1,6 +1,6 @@
-##Question
-Represent Question(Poll). It contain question_text that represent question of Poll and contain other information such as
-Number of Participant.
+## Question
+- Represent Question(Poll). It contain question_text that represent question of Poll and contain other information such as
+-- Number of Participant.
 Contain business logic that calculate trend and engagement.
 Contain a way to check about upvote and downvote
 ##Choice
