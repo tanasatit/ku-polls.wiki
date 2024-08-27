@@ -8,6 +8,8 @@
 
 - [Project Plan](https://github.com/tanasatit/ku-polls/wiki/Project-Plan)
 
+-[Domain UML](https://github.com/tanasatit/ku-polls/wiki/Project-Plan)
+
 ## Iteration Plan
 
 - [Iteration 1 Plan](https://github.com/tanasatit/ku-polls/wiki/Iteration1)
