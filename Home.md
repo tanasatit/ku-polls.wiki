@@ -8,7 +8,7 @@
 
 - [Project Plan](https://github.com/tanasatit/ku-polls/wiki/Project-Plan)
 
-- [Domain Model](https://github.com/tanasatit/ku-polls/wiki/Project-Plan)
+- [Domain Model](https://github.com/tanasatit/ku-polls/wiki/Domain-Model)
 
 ## Iteration Plan
 
