@@ -1,3 +1,4 @@
+## Iteration 1 Domain Model
 <img width="818" alt="image" src="https://github.com/user-attachments/assets/3db8796c-e0eb-49ec-896a-8f828f27c337">
 
 ### Question
