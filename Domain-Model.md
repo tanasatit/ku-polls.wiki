@@ -11,7 +11,7 @@
 # Iteration 3 Domain Model
 <img width="889" alt="image" src="https://github.com/user-attachments/assets/70c6e981-1e97-49ba-a911-2e72457e1fa5">
 To count the number of votes for a specific choice, you can utilize the relationship between the Vote and Choice entities. In Django, this can be done efficiently by using the filter method on a QuerySet, followed by the count method to return the total number of votes for a given choice.
-"""python
+"""
 def votes(choice: Choice) -> int:
     """Return the total number of votes for a choice."""
     return Vote.objects.filter(choice=choice).count()
