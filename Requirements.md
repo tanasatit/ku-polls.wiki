@@ -9,7 +9,7 @@
 
 ### 3. Poll Listing
 - Users can browse a list of all active and past polls.
-- Polls should display their current status (active or closed) based on the defined time range.
+- Polls should display their current status (open or closed) based on the defined time range.
 
 ### 4. Results Viewing
 - Users can view the results of polls after voting or once the poll has closed.
